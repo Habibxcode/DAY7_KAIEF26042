@@ -1,0 +1,106 @@
+# ─── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ─── Distribution / packaging ─────────────────────────────────────────────
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ─── Virtual environments ─────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env/
+env.bak/
+venv.bak/
+
+# ─── Environment variables ────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ─── Jupyter Notebooks ────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── NLTK / datasets / model artefacts ───────────────────────────────────
+nltk_data/
+data/
+datasets/
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pt
+*.pth
+
+# ─── Logs ─────────────────────────────────────────────────────────────────
+*.log
+logs/
+*.out
+
+# ─── Testing ──────────────────────────────────────────────────────────────
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# ─── Type checkers & linters ──────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+
+# ─── IDE / editor ─────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ─── OS artefacts ─────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─── Secrets / credentials ────────────────────────────────────────────────
+secrets.yaml
+secrets.json
+credentials.json
+service_account.json
