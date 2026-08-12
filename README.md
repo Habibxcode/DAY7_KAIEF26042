@@ -10,7 +10,7 @@
 
 ---
 
-## 🧠 Project Overview
+##  Project Overview
 
 This repository contains three self-contained NLP systems built as part of the **Knots AI Engineering Foundation Cohort 1** programme at the **Information Technology University (ITU), Lahore**.
 
@@ -41,7 +41,7 @@ DAY7/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.9 or higher
@@ -187,7 +187,7 @@ TOP 20 MOST POSITIVE PREDICTIVE WORDS
 
 <div align="center">
 
-Made with 🧠 by **[habibxcode](https://github.com/habibxcode)**
+Made by **[habibxcode](https://github.com/habibxcode)**
 *Knots AI Engineering Foundation · Cohort 1 · ITU Lahore*
 
 </div>
