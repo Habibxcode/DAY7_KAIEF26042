@@ -3,27 +3,13 @@
 <div align="center">
 
 ```
- _   _ _     ____    ____            _
-| \ | | |   |  _ \  |  _ \ __ _ _ _| |_ ___
-|  \| | |   | |_) | | |_) / _` | '__| __/ __|
-| |\  | |___|  __/  |  __/ (_| | |  | |_\__ \
-|_| \_|_____|_|     |_|   \__,_|_|   \__|___/
-```
-
-**Cohort 1 · Day 7 · AI Engineering Foundation**
-
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://python.org)
-[![NLTK](https://img.shields.io/badge/NLTK-3.8%2B-green)](https://www.nltk.org)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange)](https://scikit-learn.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
-
 *From grammar rules to trained classifiers — a complete tour of classical NLP.*
 
 </div>
 
 ---
 
-## 🧠 Project Overview
+##  Project Overview
 
 This repository contains three self-contained NLP systems built as part of the **Knots AI Engineering Foundation Cohort 1** programme at the **Information Technology University (ITU), Lahore**.
 
@@ -48,13 +34,17 @@ DAY7/
 │   ├── parser.py         ← Part 1: CFG syntactic parser
 │   ├── generator.py      ← Part 2: n-gram language model & text generator
 │   └── sentiment.py      ← Part 3: IMDB sentiment classifier
+├── screenshots/
+│   ├── parser_output.png
+│   ├── generator_output.png
+│   └── sentiment_output.png
 ├── README.md
 └── .gitignore
 ```
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.9 or higher
@@ -94,7 +84,7 @@ Or simply run any script — they auto-download required data on first run.
 
 ---
 
-## 🚀 Usage
+## Usage
 
 All scripts are fully self-contained. Run from the project root:
 
@@ -119,6 +109,8 @@ Tokens   : ['the', 'dog', 'barked', 'at', 'the', 'cat']
 [RESULT] The sentence is UNAMBIGUOUS under this grammar.
 ```
 
+![CFG Parser — terminal output](screenshots/parser_output.png)
+
 ---
 
 ### Part 2 — N-gram Text Generator
@@ -140,6 +132,8 @@ TRIGRAM [1] She was very much pleased with the situation.
 Bigram  perplexity : 312.45
 Trigram perplexity : 189.23
 ```
+
+![N-gram Generator — terminal output](screenshots/generator_output.png)
 
 ---
 
@@ -169,6 +163,8 @@ TOP 20 MOST POSITIVE PREDICTIVE WORDS
   2. brilliant   coef = +2.9873
   ...
 ```
+
+![Sentiment Classifier — terminal output](screenshots/sentiment_output.png)
 
 ---
 
@@ -200,7 +196,7 @@ TOP 20 MOST POSITIVE PREDICTIVE WORDS
 
 <div align="center">
 
-Made with 🧠 by **[habibxcode](https://github.com/habibxcode)**
+Made by **[habibxcode](https://github.com/habibxcode)**
 *Knots AI Engineering Foundation · Cohort 1 · ITU Lahore*
 
 </div>
