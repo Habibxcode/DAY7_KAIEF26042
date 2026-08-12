@@ -3,7 +3,7 @@
 <div align="center">
 
 ```
- _   _ _     ____    ____            _
+ _   _ _     ____    ____           _
 | \ | | |   |  _ \  |  _ \ __ _ _ _| |_ ___
 |  \| | |   | |_) | | |_) / _` | '__| __/ __|
 | |\  | |___|  __/  |  __/ (_| | |  | |_\__ \
@@ -11,11 +11,6 @@
 ```
 
 **Cohort 1 · Day 7 · AI Engineering Foundation**
-
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://python.org)
-[![NLTK](https://img.shields.io/badge/NLTK-3.8%2B-green)](https://www.nltk.org)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange)](https://scikit-learn.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 *From grammar rules to trained classifiers — a complete tour of classical NLP.*
 
