@@ -2,14 +2,6 @@
 
 <div align="center">
 
-```
- _   _ _     ____    ____           _
-| \ | | |   |  _ \  |  _ \ __ _ _ _| |_ ___
-|  \| | |   | |_) | | |_) / _` | '__| __/ __|
-| |\  | |___|  __/  |  __/ (_| | |  | |_\__ \
-|_| \_|_____|_|     |_|   \__,_|_|   \__|___/
-```
-
 **Cohort 1 · Day 7 · AI Engineering Foundation**
 
 *From grammar rules to trained classifiers — a complete tour of classical NLP.*
