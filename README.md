@@ -2,14 +2,20 @@
 
 <div align="center">
 
-```
+**Cohort 1 · Day 7 · AI Engineering Foundation**
+
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://python.org)
+[![NLTK](https://img.shields.io/badge/NLTK-3.8%2B-green)](https://www.nltk.org)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange)](https://scikit-learn.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+
 *From grammar rules to trained classifiers — a complete tour of classical NLP.*
 
 </div>
 
 ---
 
-##  Project Overview
+## Project Overview
 
 This repository contains three self-contained NLP systems built as part of the **Knots AI Engineering Foundation Cohort 1** programme at the **Information Technology University (ITU), Lahore**.
 
@@ -20,20 +26,21 @@ This repository contains three self-contained NLP systems built as part of the *
 | `sentiment.py` | Sentiment Classification | TF-IDF + Logistic Regression |
 
 ### Highlights
-- 🌳 **CFG Parser** — 10+ production rules, PP-attachment ambiguity detection, pretty-printed parse trees
-- 📖 **N-gram Generator** — Real Gutenberg corpus, Laplace smoothing, perplexity evaluation, qualitative analysis
-- 🎭 **Sentiment Classifier** — IMDB dataset, >88 % accuracy, top 20 positive/negative predictive words
+
+- **CFG Parser** — 10+ production rules, PP-attachment ambiguity detection, pretty-printed parse trees
+- **N-gram Generator** — Real Gutenberg corpus, Laplace smoothing, perplexity evaluation, qualitative analysis
+- **Sentiment Classifier** — IMDB dataset, >88% accuracy, top 20 positive/negative predictive words
 
 ---
 
-## 📁 File Structure
+## File Structure
 
 ```
 DAY7/
 ├── day7_project/
-│   ├── parser.py         ← Part 1: CFG syntactic parser
-│   ├── generator.py      ← Part 2: n-gram language model & text generator
-│   └── sentiment.py      ← Part 3: IMDB sentiment classifier
+│   ├── parser.py         (Part 1: CFG syntactic parser)
+│   ├── generator.py      (Part 2: n-gram language model & text generator)
+│   └── sentiment.py      (Part 3: IMDB sentiment classifier)
 ├── screenshots/
 │   ├── parser_output.png
 │   ├── generator_output.png
@@ -44,9 +51,10 @@ DAY7/
 
 ---
 
-##  Installation
+## Installation
 
 ### Prerequisites
+
 - Python 3.9 or higher
 - `pip` package manager
 
@@ -95,11 +103,13 @@ python day7_project/parser.py
 ```
 
 **What it does:**
+
 - Defines a CFG with rules for `S, NP, VP, PP, Det, N, V, Adj, Adv`
 - Parses "the dog barked at the cat" and "she walked in the park with a friend"
 - Prints all valid parse trees and flags structural ambiguity
 
 **Sample output:**
+
 ```
 Sentence : "the dog barked at the cat"
 Tokens   : ['the', 'dog', 'barked', 'at', 'the', 'cat']
@@ -120,12 +130,14 @@ python day7_project/generator.py
 ```
 
 **What it does:**
+
 - Loads *Emma* by Jane Austen from NLTK's Gutenberg corpus
 - Builds bigram and trigram models with Laplace (add-1) smoothing
 - Generates 5 sentences from each model
-- Computes and compares perplexity on a 10 % held-out test set
+- Computes and compares perplexity on a 10% held-out test set
 
 **Sample output:**
+
 ```
 BIGRAM  [1] She was not very good.
 TRIGRAM [1] She was very much pleased with the situation.
@@ -144,14 +156,16 @@ python day7_project/sentiment.py
 ```
 
 **What it does:**
+
 - Loads NLTK's IMDB movie reviews (2000 reviews, 50/50 split)
-- Preprocesses text (lowercase → remove punctuation → remove stopwords)
+- Preprocesses text (lowercase, remove punctuation, remove stopwords)
 - Vectorises with `TfidfVectorizer(max_features=10000, ngram_range=(1,2))`
-- Trains `LogisticRegression` and targets **>88 % accuracy**
+- Trains `LogisticRegression` and targets **>88% accuracy**
 - Prints a full classification report with precision, recall, and F1-score
 - Lists the top 20 most positive and top 20 most negative predictive words
 
 **Sample output:**
+
 ```
               precision    recall  f1-score   support
     Negative       0.90      0.89      0.89       200
@@ -168,7 +182,7 @@ TOP 20 MOST POSITIVE PREDICTIVE WORDS
 
 ---
 
-## 📚 Concepts Covered
+## Concepts Covered
 
 | Concept | Where |
 |---------|-------|
@@ -185,10 +199,10 @@ TOP 20 MOST POSITIVE PREDICTIVE WORDS
 
 ---
 
-## 📖 References
+## References
 
 - Bird, S., Klein, E., & Loper, E. (2009). *Natural Language Processing with Python*. O'Reilly.
-- Manning, C. D., & Schütze, H. (1999). *Foundations of Statistical NLP*. MIT Press.
+- Manning, C. D., & Schutze, H. (1999). *Foundations of Statistical NLP*. MIT Press.
 - [NLTK Documentation](https://www.nltk.org/)
 - [scikit-learn Documentation](https://scikit-learn.org/stable/)
 
@@ -197,6 +211,7 @@ TOP 20 MOST POSITIVE PREDICTIVE WORDS
 <div align="center">
 
 Made by **[habibxcode](https://github.com/habibxcode)**
+
 *Knots AI Engineering Foundation · Cohort 1 · ITU Lahore*
 
 </div>
